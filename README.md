@@ -55,6 +55,8 @@ gs://dsai694-taxi-trips-bucket/processed/chicago/ and gs://dsai694-taxi-trips-bu
 | Order | File | Description | 
 | --- | --- | --- |
 | 1 | 01_create_chicago_nyc_rdds.ipynb | creates processed files from the raw data in the bucket. Writes data back to bucket. | 
+| 2 | 01_load_chicago_ny_rdds.ipynb | Q2: loads raw data as RDDs, counts trips per month, and joins the two cities on month with join(). |
+| 3 | 02_q3_q4_daily_rdds.ipynb | Q3/Q4: loads raw data as RDDs, aggregates per day, joins both cities on date, and saves the result with saveAsTextFile(). |
 | - | README.md | description of project | 
 | - | requirements.txt | Python packages used | 
 To run, first run set_gcp_credentials.ipynb. Then open notebook in Databricks and run from a cluster (not serverless)
