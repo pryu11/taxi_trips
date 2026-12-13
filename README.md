@@ -33,6 +33,7 @@ Ny Taxi Trips: Each row is one taxi trip reported to the city of NY with pickup/
 | 5 | fare | Trip Fare (USD) | 
 | 6 | tips | reported tip (USD) | 
 | 7 | payment_type | Credit Card, Cash, etc. | 
+
 **NYC:** gs://dsai694-taxi-trips-bucket/raw/nyc/
 | # | Column | Description | 
 | --- | --- | --- |
