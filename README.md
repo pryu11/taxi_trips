@@ -52,6 +52,7 @@ gs://dsai694-taxi-trips-bucket/processed/chicago_portal/ and gs://dsai694-taxi-t
 | 3 | payment_type | String of type name in Chicago and a code for NYC | 
 | 4 | miles | float of trip distance (miles) | 
 | 5 | minutes | float of trip time (minutes) | 
+
 ### NYC daily aggregate
 gs://dsai694-taxi-trips-bucket/processed/nyc_daily_agg/ (one row per date, 1,430 rows)
 | # | Column | Description | 
